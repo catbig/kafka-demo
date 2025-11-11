@@ -1,0 +1,9 @@
+{
+  "name": "suspicious-file-sink",
+  "config": {
+    "connector.class": "FileStreamSink",
+    "tasks.max": "1",
+    "topics": "suspicious_transactions",
+    "file": "/tmp/suspicious_transactions.txt"
+  }
+}
